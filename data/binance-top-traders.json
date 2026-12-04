@@ -1,20 +1,20 @@
 {
-  "fetched_at": "2026-12-03T11:19:52.157573Z",
-  "history_points": 174,
+  "fetched_at": "2026-12-04T07:47:29.891374Z",
+  "history_points": 160,
   "latest": {
-    "smart_money_long_traders": 1007,
-    "smart_money_long_whales": 285,
-    "smart_money_ls_ratio": 0.2276,
-    "smart_money_short_traders": 1340,
-    "smart_money_short_whales": 468,
-    "timestamp": "2026-12-03 19:15",
-    "top_pos_ls_ratio": 1.9307
+    "smart_money_long_traders": 1050,
+    "smart_money_long_whales": 302,
+    "smart_money_ls_ratio": 0.2297,
+    "smart_money_short_traders": 1228,
+    "smart_money_short_whales": 424,
+    "timestamp": "2026-12-04 15:45",
+    "top_pos_ls_ratio": 2.0376
   },
   "mirror": "https://smart-money-collector.andychien-design.workers.dev",
   "signal_1h": {
     "bias": "long",
-    "interpretation": "Top-Trader bleiben long-lastig und weitgehend stabil",
-    "movement": "stable"
+    "interpretation": "Top-Trader bleiben long-lastig, bauen den Long-Bias aber ab",
+    "movement": "more_short"
   },
   "signal_4h": {
     "bias": "long",
