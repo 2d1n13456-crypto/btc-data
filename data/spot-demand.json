@@ -1,76 +1,76 @@
 {
   "binance_btc_usdt": {
     "h1": {
-      "buy_sell_ratio": 0.8401705672984193,
-      "close_time_ms": 1796511599999,
-      "delta_quote_usdt": -5398803.638634805,
-      "open_time_ms": 1796508000000,
-      "quote_volume_usdt": 62158260.7565692,
-      "taker_buy_quote_usdt": 28379728.5589672,
-      "taker_buy_share_pct": 45.65721146881975,
-      "taker_sell_quote_usdt": 33778532.197602004,
-      "taker_sell_share_pct": 54.342788531180254,
-      "trade_count": 143592
+      "buy_sell_ratio": 1.0710728010164206,
+      "close_time_ms": 1796540399999,
+      "delta_quote_usdt": 1928024.9023556933,
+      "open_time_ms": 1796536800000,
+      "quote_volume_usdt": 56182954.3488607,
+      "taker_buy_quote_usdt": 29055489.6256082,
+      "taker_buy_share_pct": 51.71584506786869,
+      "taker_sell_quote_usdt": 27127464.723252505,
+      "taker_sell_share_pct": 48.28415493213131,
+      "trade_count": 268050
     },
     "h4": {
-      "buy_sell_ratio": 1.214119945230314,
-      "close_time_ms": 1796500799999,
-      "delta_quote_usdt": 63126119.29540157,
-      "open_time_ms": 1796486400000,
-      "quote_volume_usdt": 652759366.4690934,
-      "taker_buy_quote_usdt": 357942742.8822475,
-      "taker_buy_share_pct": 54.83532849454643,
-      "taker_sell_quote_usdt": 294816623.58684593,
-      "taker_sell_share_pct": 45.164671505453576,
-      "trade_count": 1289615
+      "buy_sell_ratio": 1.0221763935345471,
+      "close_time_ms": 1796529599999,
+      "delta_quote_usdt": 3066939.2172095776,
+      "open_time_ms": 1796515200000,
+      "quote_volume_usdt": 279661888.0245348,
+      "taker_buy_quote_usdt": 141364413.6208722,
+      "taker_buy_share_pct": 50.548329849103446,
+      "taker_sell_quote_usdt": 138297474.40366262,
+      "taker_sell_share_pct": 49.451670150896554,
+      "trade_count": 1114614
     },
     "m15": {
-      "buy_sell_ratio": 0.8049877271848777,
-      "close_time_ms": 1796511599999,
-      "delta_quote_usdt": -2302552.7280778997,
-      "open_time_ms": 1796510700000,
-      "quote_volume_usdt": 21311886.4540221,
-      "taker_buy_quote_usdt": 9504666.8629721,
-      "taker_buy_share_pct": 44.597961252643245,
-      "taker_sell_quote_usdt": 11807219.591049999,
-      "taker_sell_share_pct": 55.40203874735676,
-      "trade_count": 38523
+      "buy_sell_ratio": 1.03423821925556,
+      "close_time_ms": 1796541299999,
+      "delta_quote_usdt": 393200.1983181983,
+      "open_time_ms": 1796540400000,
+      "quote_volume_usdt": 23361696.0411238,
+      "taker_buy_quote_usdt": 11877448.119721,
+      "taker_buy_share_pct": 50.84154891328534,
+      "taker_sell_quote_usdt": 11484247.9214028,
+      "taker_sell_share_pct": 49.15845108671467,
+      "trade_count": 95595
     },
     "source": "Binance Spot public klines",
     "status": "ok"
   },
   "coinbase_btc_usd": {
     "coverage_15m_complete": true,
-    "coverage_1h_complete": false,
+    "coverage_1h_complete": true,
     "h1": {
-      "aggressive_buy_usd": 21303594.8379384,
-      "aggressive_sell_usd": 20371457.683395334,
-      "buy_sell_ratio": 1.0457570179331275,
-      "spot_cvd_usd": 932137.1545430683,
-      "taker_buy_share_pct": 51.11833950786972,
-      "trade_count": 80000
+      "aggressive_buy_usd": 19563565.06155555,
+      "aggressive_sell_usd": 22179170.99281118,
+      "buy_sell_ratio": 0.8820692652532679,
+      "spot_cvd_usd": -2615605.931255631,
+      "taker_buy_share_pct": 46.86699270521103,
+      "trade_count": 63594
     },
     "m15": {
-      "aggressive_buy_usd": 11876860.098519951,
-      "aggressive_sell_usd": 10676136.841968443,
-      "buy_sell_ratio": 1.1124679529988228,
-      "spot_cvd_usd": 1200723.2565515079,
-      "taker_buy_share_pct": 52.6620037676587,
-      "trade_count": 38622
+      "aggressive_buy_usd": 6290298.628704453,
+      "aggressive_sell_usd": 5472403.733499836,
+      "buy_sell_ratio": 1.1494580690744354,
+      "spot_cvd_usd": 817894.8952046167,
+      "taker_buy_share_pct": 53.47664537458952,
+      "trade_count": 19627
     },
-    "oldest_trade_time": "2026-12-05T22:23:53.000575Z",
-    "pages_fetched": 80,
+    "oldest_trade_time": "2026-12-06T06:15:40.446150Z",
+    "pages_fetched": 64,
     "side_definition": "API side is maker side; aggressor side inverted",
     "source": "Coinbase Exchange public trades",
     "status": "ok"
   },
-  "fetched_at": "2026-12-05T23:10:33.327936Z",
+  "fetched_at": "2026-12-06T07:15:58.394618Z",
   "kraken_btc_usd_orderbook": {
-    "ask_notional_usd": 21240.758018806002,
-    "ask_share_pct": 40.51241737099772,
-    "bid_notional_usd": 31189.482873242003,
-    "bid_share_pct": 59.48758262900228,
-    "imbalance_pct": 18.975165258004573,
+    "ask_notional_usd": 150266.764367395,
+    "ask_share_pct": 57.43704981063788,
+    "bid_notional_usd": 111353.15668148201,
+    "bid_share_pct": 42.56295018936211,
+    "imbalance_pct": -14.87409962127577,
     "levels_ask": 10,
     "levels_bid": 10,
     "note": "Standing liquidity only; not proof of executed buying pressure",
@@ -79,8 +79,8 @@
   },
   "purpose": "BTC spot demand",
   "quality": {
-    "coinbase_1h_complete": false,
+    "coinbase_1h_complete": true,
     "executed_flow_available": true,
-    "primary_signal": "binance_btc_usdt"
+    "primary_signal": "coinbase_btc_usd"
   }
 }
