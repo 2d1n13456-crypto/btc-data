@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-11T20:43:03.465166Z",
-  "history_points": 114,
+  "fetched_at": "2026-12-12T10:58:18.644208Z",
+  "history_points": 171,
   "latest": {
-    "smart_money_long_traders": 704,
-    "smart_money_long_whales": 234,
-    "smart_money_ls_ratio": 0.3627,
-    "smart_money_short_traders": 1619,
-    "smart_money_short_whales": 494,
-    "timestamp": "2026-12-12 04:30",
-    "top_pos_ls_ratio": 1.6682
+    "smart_money_long_traders": 711,
+    "smart_money_long_whales": 215,
+    "smart_money_ls_ratio": 0.338,
+    "smart_money_short_traders": 1510,
+    "smart_money_short_whales": 496,
+    "timestamp": "2026-12-12 18:45",
+    "top_pos_ls_ratio": 1.5725
   },
   "mirror": "https://smart-money-collector.andychien-design.workers.dev",
   "signal_1h": {
