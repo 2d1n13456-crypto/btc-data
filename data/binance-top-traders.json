@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-31T23:26:25.112859Z",
-  "history_points": 126,
+  "fetched_at": "2027-01-01T06:34:18.987817Z",
+  "history_points": 155,
   "latest": {
-    "smart_money_long_traders": 653,
-    "smart_money_long_whales": 170,
-    "smart_money_ls_ratio": 0.4087,
-    "smart_money_short_traders": 882,
-    "smart_money_short_whales": 326,
-    "timestamp": "2027-01-01 07:15",
-    "top_pos_ls_ratio": 2.1297
+    "smart_money_long_traders": 849,
+    "smart_money_long_whales": 197,
+    "smart_money_ls_ratio": 0.5101,
+    "smart_money_short_traders": 863,
+    "smart_money_short_whales": 324,
+    "timestamp": "2027-01-01 14:30",
+    "top_pos_ls_ratio": 2.1824
   },
   "mirror": "https://smart-money-collector.andychien-design.workers.dev",
   "signal_1h": {
     "bias": "long",
-    "interpretation": "Top-Trader bleiben long-lastig, bauen den Long-Bias aber ab",
-    "movement": "more_short"
+    "interpretation": "Top-Trader bleiben long-lastig und weitgehend stabil",
+    "movement": "stable"
   },
   "signal_4h": {
     "bias": "long",
-    "interpretation": "Top-Trader bleiben long-lastig, bauen den Long-Bias aber ab",
-    "movement": "more_short"
+    "interpretation": "Top-Trader bleiben long-lastig und weitgehend stabil",
+    "movement": "stable"
   },
   "source": "Binance Smart Money public mirror",
   "status": "ok",
